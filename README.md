@@ -2,7 +2,8 @@
 
 [![EMBC 2022](https://img.shields.io/badge/EMBC-2022-blue)](https://embc.embs.org/2022/)
 [![DOI](https://img.shields.io/badge/DOI-10.1109%2FEMBC48229.2022.9871685-informational)](https://doi.org/10.1109/EMBC48229.2022.9871685)
-[![Python 3.12](https://img.shields.io/badge/Python-3.11-green)](https://www.python.org/)
+[![Project Page](https://img.shields.io/badge/Project-Page-brightgreen)](https://deepgraphcut.tiiny.site/)
+[![Python 3.11](https://img.shields.io/badge/Python-3.11-green)](https://www.python.org/)
 [![PyTorch 2.11](https://img.shields.io/badge/PyTorch-2.11-orange)](https://pytorch.org/)
 [![MONAI 1.6](https://img.shields.io/badge/MONAI-1.6-teal)](https://monai.io/)
 
@@ -12,7 +13,7 @@
 > <sup>2</sup>Dept. of Neuro-radiology, Institute of Neurosciences, Kolkata, India &nbsp;
 > <sup>3</sup>Dept. of Information Engineering, University of Padova, Italy & School of Engineering, London South Bank University, UK
 >
-> *2022 44th Annual International Conference of the IEEE Engineering in Medicine & Biology Society (EMBC), Glasgow, UK* &nbsp;·&nbsp; [Paper (IEEE Xplore)](https://ieeexplore.ieee.org/document/9871685/) &nbsp;·&nbsp; [PDF](paper/EMBC_2022.pdf)
+> *2022 44th Annual International Conference of the IEEE Engineering in Medicine & Biology Society (EMBC), Glasgow, UK* &nbsp;·&nbsp; [Paper (IEEE Xplore)](https://ieeexplore.ieee.org/document/9871685/) &nbsp;·&nbsp; [PDF](paper/EMBC_2022.pdf) &nbsp;·&nbsp; [Project Page](https://deepgraphcut.tiiny.site/)
 
 * * *
 
