@@ -13,7 +13,7 @@
 > <sup>2</sup>Dept. of Neuro-radiology, Institute of Neurosciences, Kolkata, India &nbsp;
 > <sup>3</sup>Dept. of Information Engineering, University of Padova, Italy & School of Engineering, London South Bank University, UK
 >
-> *2022 44th Annual International Conference of the IEEE Engineering in Medicine & Biology Society (EMBC), Glasgow, UK* &nbsp;·&nbsp; [Paper (IEEE Xplore)](https://ieeexplore.ieee.org/document/9871685/) &nbsp;·&nbsp; [PDF](paper/EMBC_2022.pdf) &nbsp;·&nbsp; [Project Page](https://deepgraphcut.tiiny.site/)
+> *2022 44th Annual International Conference of the IEEE Engineering in Medicine & Biology Society (EMBC), Glasgow, UK* &nbsp;·&nbsp; [Paper (IEEE Xplore)](https://ieeexplore.ieee.org/document/9871685/) &nbsp;·&nbsp; [PDF](paper/EMBC_2022.pdf) &nbsp;·&nbsp; [Project Page](https://deepgraphcut.tiiny.site/) &nbsp;·&nbsp; [Desktop App](https://drive.google.com/file/d/1t-N5QJHotN8ErMumyIr3sLZmjuWVLP2M/view?usp=sharing)
 
 * * *
 
@@ -82,6 +82,23 @@ Setup: T1CE input, whole-tumour target, 3D UNet trained for **500 epochs** on 22
 
 <p align="center"><img src="assets/multiview_Brats18_TCIA02_374_1.png" width="100%" alt="Axial, coronal and sagittal views"></p>
 <!-- RESULTS:END -->
+
+* * *
+
+## Desktop App
+
+You can download the Deep GraphCut application and test the model on your own scans, with no Python, GPU or
+installation needed:
+
+**[Download Deep GraphCut for Windows (zip, 113 MB)](https://drive.google.com/file/d/1t-N5QJHotN8ErMumyIr3sLZmjuWVLP2M/view?usp=sharing)**
+
+1. Extract the whole zip and open `Deep GraphCut.exe` (64-bit Windows 10 or 11, 8 GB of memory recommended).
+   The app is not signed, so if Windows shows a warning, click **More info**, then **Run anyway**.
+2. Click **Upload sample file** to try the included scan, or **Upload scan** to open your own `.nii` / `.nii.gz`
+   file (skull-stripped T1CE brain MRI).
+3. Scroll through the axial, sagittal and coronal views, and click **Download segmentation** to save the result.
+
+The app is a proof of concept and is not for clinical use.
 
 * * *
 
